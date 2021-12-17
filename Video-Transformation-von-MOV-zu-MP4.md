@@ -1,0 +1,1 @@
+`ffmpeg -i demo.mov -vcodec h264 -vf scale=-1:720  -acodec mp2 demo.mp4`
