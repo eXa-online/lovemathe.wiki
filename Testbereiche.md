@@ -4,9 +4,10 @@
   * Mengen ergänzen
   * Mengen reduzieren
 * Größen
-* Zahlwortsequenz
-* Zahlenvergleich
+* Ausdehnung
+* ¿Zahlwortsequenz?
+* ¿Zahlenvergleich?
 * Teil-Ganzes-Konzept
 * Abzählen
 * Anzahl
-* Zahlrelationen
+* ¿Zahlrelationen?
