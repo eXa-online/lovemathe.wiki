@@ -11,3 +11,4 @@
 * Abzählen
 * Anzahl
 * ¿Zahlrelationen?
+* Simultanerfassung
