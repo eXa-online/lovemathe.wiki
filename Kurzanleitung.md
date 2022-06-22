@@ -54,7 +54,7 @@ _Am Baum sollten rote Äpfel hängen_
 
 ![Mengengleichheit](./images/qe4.png)
 
-_Sie Sonne sollte einen Sonnenbrille mit dunklen Gläsern auf haben_
+_Sie Sonne sollte einen Sonnenbrille mit dunklen Gläsern tragen_
 
 ### Simultanerfassung
 
