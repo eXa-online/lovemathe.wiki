@@ -34,7 +34,7 @@ Die Reihenfolge ist wie folgt festgelegt:
 
 8. Mengen reduzieren: Tomatenpflanze
 
-Großer Wert wurde bei der Konzeption darauf gelegt, dass alles, was potenziell zur Demotivation führen könnte, verhindert wird. Bei jedem Spiel gibt es ein Teilbild (Badge) vom Gesamtbild, dass sich mit jeder richtigen Antwort ändert. Die Badges sind so gestaltet, dass sie in den oberen Leveln nicht auf den ersten Blick zu unterscheiden sind. Damit soll verhindert werden, dass es in Gruppentests zu wettbewerbsähnlichen Situationen kommt. Wenn alle Spiele absolviert sind wird das Gesamtbild angezeigt.
+Großer Wert wurde bei der Konzeption darauf gelegt, dass alles, was potenziell zur Demotivation führen könnte, verhindert wird. Bei jedem Spiel gibt es ein Teilbild (Badge, z.B. eine Sonne oder ein Baum) vom Gesamtbild, dass sich mit jeder richtigen Antwort ändert. Die Badges sind so gestaltet, dass sie in den oberen Leveln nicht auf den ersten Blick zu unterscheiden sind. Damit soll verhindert werden, dass es in Gruppentests zu wettbewerbsähnlichen Situationen kommt, weil Kinder die erreichten Badges vergleichen. Wenn alle Spiele absolviert sind, wird das Gesamtbild angezeigt.
 
 
 ## Auswertung
