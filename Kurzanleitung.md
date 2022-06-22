@@ -1,7 +1,7 @@
 # LoveMathe - Kurzanleitung
 ## Zweck
 Es soll spielerisch ermittelt werden, ob einzelne Vorschulkinder auf potenzielle Rechenschwierigkeiten getestet werden sollten. LoveMathe stellt hierbei einen Vortest dar.  
-Die Kinder spielen und werden dabei auf grundlegende mathematische Fähigkeiten getestet. Diese sind :
+Die Kinder spielen und werden dabei auf grundlegende mathematische Fähigkeiten getestet. Diese sind:
 
 - Mengen
 - Zahlenseriation
@@ -9,7 +9,7 @@ Die Kinder spielen und werden dabei auf grundlegende mathematische Fähigkeiten 
 - Simultanerkennung und
 - Orientierung
 
-Sollte bei einem Kind festgestellt werden, dass es Schwierigkeiten mit einem oder mehreren spielen hat sollte genauer hingeschaut werden.
+Sollte bei einem Kind festgestellt werden, dass es Schwierigkeiten mit einem oder mehreren spielen hat, sollte man genauer hinschauen.
 
 ## Aufbau
 Es gibt ein Übersichtsbild, das sich nach jedem gespielten Spiel verändert (bunter wird).
@@ -34,7 +34,7 @@ Die Reihenfolge ist wie folgt festgelegt:
 
 8. Mengen reduzieren: Tomatenpflanze
 
-Großer Wert wurde bei der Konzeption darauf gelegt, dass alles, was potenziell zur Demotivation führen könnte, verhindert wird. Bei jedem Spiel gibt es ein Teilbild (Badge) vom Gesamtbild, dass sich mit jeder richtigen Antwort ändert. die Badges sind so gestaltet, dass sie in den oberen Leveln nicht auf den ersten Blick zu unterscheiden sind. Damit soll verhindert werden, dass es in Gruppentests zu wetttbewerbsähnlichen Situationen kommt. Wenn alle Spiele absolviert sind wird das Gesamtbild angezeigt.
+Großer Wert wurde bei der Konzeption darauf gelegt, dass alles, was potenziell zur Demotivation führen könnte, verhindert wird. Bei jedem Spiel gibt es ein Teilbild (Badge) vom Gesamtbild, dass sich mit jeder richtigen Antwort ändert. Die Badges sind so gestaltet, dass sie in den oberen Leveln nicht auf den ersten Blick zu unterscheiden sind. Damit soll verhindert werden, dass es in Gruppentests zu wettbewerbsähnlichen Situationen kommt. Wenn alle Spiele absolviert sind wird das Gesamtbild angezeigt.
 
 
 ## Auswertung
