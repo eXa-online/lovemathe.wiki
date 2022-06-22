@@ -1,17 +1,97 @@
-# Kurzanleitung
-## Prinzipien
+# LoveMathe - Kurzanleitung
+## Zweck
+Es soll spielerisch ermittelt werden, ob einzelne Vorschulkinder auf potenzielle Rechenschwierigkeiten getestet werden sollten. LoveMathe stellt hierbei einen Vortest dar.  
 Die Kinder spielen und werden dabei auf grundlegende mathematische Fähigkeiten getestet. Diese sind :
 
 - Mengen
 - Zahlenseriation
-- Abzählen und Simultanerkennung
+- Abzählen
+- Simultanerkennung und
+- Orientierung
 
-Jedes spiel hat 6 Level, wobei die Level nicht zwingend eine Schwierigkeitssteigerung darstellen. Als ausreichend kann angesehen werden, wenn 4 Level richtig beantwortet wurden.
-Großer Wert wurde bei der Konzeption darauf gelegt, dass alles was potenziell zur Demotivation führen könnte verhindert wird. Bei jedem Spiel gibt es ein Teilbild (Badge) vom Gesamtbild, dass sich mit jeder richtigen Antwort ändert. die Badges sind so gestaltet, dass sie in den oberen Leveln nicht auf den ersten Blick zu unterscheiden sind. Damit soll verhindert werden, dass es in Gruppentests zu wetttbewerbsähnlichen Situationen kommt.
+Sollte bei einem Kind festgestellt werden, dass es Schwierigkeiten mit einem oder mehreren spielen hat sollte genauer hingeschaut werden.
 
-![Geamtbild](./images/Final.png)
-
-## Startbildschirm
-Durch Klick wird das Spiel gestartet und es erfolgt eine kurze Anleitung. In dieser Anleitung wird der prinzipielle Aufbau der Spiele erklärt und die Kinder lernen mit der Oberfläche umzugehen. Das ist wichtig, damit die Ergebnisse nicht durch solche Sachverhalte wie Unverständnis des Konzepts, ungewohnte Bedienung (klicken) usw. unnötig verfälscht werden.
 ## Aufbau
 Es gibt ein Übersichtsbild, das sich nach jedem gespielten Spiel verändert (bunter wird).
+
+Jedes Spiel hat 6 Level, wobei die Level nicht zwingend eine Schwierigkeitssteigerung darstellen. Als ausreichend kann angesehen werden, wenn 4 Level richtig beantwortet wurden.
+
+Die Reihenfolge ist wie folgt festgelegt:
+
+1. Abzählen: Baum
+
+2. Mengengleichheit: Sonne
+
+3. Simultanerfassung: Wolke
+
+4. Mengen ergänzen: Busch
+
+5. Zahlenseriation: Teich
+
+6. Mengenvergleich: Blume
+
+7. Orientation: Haus
+
+8. Mengen reduzieren: Tomatenpflanze
+
+Großer Wert wurde bei der Konzeption darauf gelegt, dass alles, was potenziell zur Demotivation führen könnte, verhindert wird. Bei jedem Spiel gibt es ein Teilbild (Badge) vom Gesamtbild, dass sich mit jeder richtigen Antwort ändert. die Badges sind so gestaltet, dass sie in den oberen Leveln nicht auf den ersten Blick zu unterscheiden sind. Damit soll verhindert werden, dass es in Gruppentests zu wetttbewerbsähnlichen Situationen kommt. Wenn alle Spiele absolviert sind wird das Gesamtbild angezeigt.
+
+
+## Auswertung
+
+Der Gesamtstatus wird durch das Vorhandensein von zwei Grashalmen dargestellt (roter Kreis). Sind diese vorhanden, so hat das Kind bei allen Spielen mindestens vier Level erfolgreich gespielt. Wenn nicht, muss man sich die einzelnen Teilbilder anschauen um zu sehen, wo das Kind Probleme haben könnte.
+
+![Geamtbild](./images/final.png)
+
+Auf Level 4 müssen die entsprechenden Badges mindestens folgenden Zustand haben:
+### Abzählen
+
+![Abzählen](./images/count4.png)
+
+_Am Baum sollten rote Äpfel hängen_
+
+### Mengengleichheit
+
+![Mengengleichheit](./images/qe4.png)
+
+_Sie Sonne sollte einen Sonnenbrille mit dunklen Gläsern auf haben_
+
+### Simultanerfassung
+
+![Simultanerfassung](./images/ol4.png)
+
+_Der Regenbogen sollte zu sehen sein_
+
+### Mengen ergänzen
+
+![Mengen ergänzen](./images/aq4.png)
+
+_Am Strauch sollten Früchte hängen und keine Blüten mehr zu sehen sein_
+
+### Zahlenseriation
+
+![Zahlenseriation](./images/zs4.png)
+
+_Auf dem Teich sollten Seerosen zu sehen sein_
+
+### Mengenvergleich
+
+![Mengenvergleich](./images/qc4.png)
+
+_Die Blume sollte aufgeblüht sein_
+
+### Orientierung
+
+![Orientierung](./images/o4.png)
+
+_Das Haus sollte eine Tür haben_
+
+### Mengen reduzieren
+
+![Mengen reduzieren](./images/rq4.png)
+
+_Am Strauch sollten rote Tomaten hängen_
+
+
+
+
