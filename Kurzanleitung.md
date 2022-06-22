@@ -1,7 +1,7 @@
 # LoveMathe - Kurzanleitung
 ## Zweck
 Es soll spielerisch ermittelt werden, ob einzelne Vorschulkinder auf potenzielle Rechenschwierigkeiten getestet werden sollten. LoveMathe stellt hierbei einen Vortest dar.  
-Die Kinder spielen und werden dabei auf grundlegende mathematische Fähigkeiten getestet. Diese sind:
+Die Kinder werden dabei spielend auf grundlegende mathematische Fähigkeiten getestet. Diese sind:
 
 - Mengen
 - Zahlenseriation
