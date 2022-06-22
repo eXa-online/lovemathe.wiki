@@ -41,7 +41,7 @@ Großer Wert wurde bei der Konzeption darauf gelegt, dass alles, was potenziell 
 
 Der Gesamtstatus wird durch das Vorhandensein von zwei Grashalmen dargestellt (roter Kreis). Sind diese vorhanden, so hat das Kind bei allen Spielen mindestens vier Level erfolgreich gespielt. Wenn nicht, muss man sich die einzelnen Teilbilder anschauen um zu sehen, wo das Kind Probleme haben könnte.
 
-![Geamtbild](./images/final.png)
+![Gesamtbild](./images/final.png)
 
 Auf Level 4 müssen die entsprechenden Badges mindestens folgenden Zustand haben:
 ### Abzählen
