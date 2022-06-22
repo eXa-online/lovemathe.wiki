@@ -1,0 +1,1 @@
+[Kurzanleitung](https://github.com/eXa-online/lovemathe/wiki/Kurzanleitung)
