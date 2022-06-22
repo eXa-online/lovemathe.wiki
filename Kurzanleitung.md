@@ -14,7 +14,7 @@ Sollte bei einem Kind festgestellt werden, dass es Schwierigkeiten mit einem ode
 ## Aufbau
 Es gibt ein Übersichtsbild, das sich nach jedem gespielten Spiel verändert (bunter wird).
 
-Jedes Spiel hat 6 Level, wobei die Level nicht zwingend eine Schwierigkeitssteigerung darstellen. Als ausreichend kann angesehen werden, wenn 4 Level richtig beantwortet wurden.
+Jedes Spiel hat 6 Level, wobei die Level nicht zwingend eine Schwierigkeitssteigerung darstellen. Als ausreichend kann angesehen werden, wenn 4 Level richtig beantwortet bzw. gespielt wurden.
 
 Die Reihenfolge ist wie folgt festgelegt:
 
