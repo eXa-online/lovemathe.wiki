@@ -9,7 +9,7 @@ Die Kinder werden dabei spielend auf grundlegende mathematische Fähigkeiten get
 - Simultanerkennung und
 - Orientierung
 
-Sollte bei einem Kind festgestellt werden, dass es Schwierigkeiten mit einem oder mehreren spielen hat, sollte man genauer hinschauen.
+Sollte bei einem Kind festgestellt werden, dass es Schwierigkeiten mit einem oder mehreren Spielen hat, sollte man genauer hinschauen.
 
 ## Aufbau
 Es gibt ein Übersichtsbild, das sich nach jedem gespielten Spiel verändert (bunter wird).
