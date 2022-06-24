@@ -92,6 +92,10 @@ _Das Haus sollte eine Tür haben_
 
 _Am Strauch sollten rote Tomaten hängen_
 
+Um die Auswertung zu erleichtern haben wir ein PDF erstellt, dass die Bilder für die Level 4 Badges als Übersicht darstellt. 
+
+[PDF für die Auswertung](./CheatSheet.pdf)
+
 
 
 
