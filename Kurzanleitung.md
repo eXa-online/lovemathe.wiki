@@ -48,49 +48,49 @@ Auf Level 4 müssen die entsprechenden Badges mindestens folgenden Zustand haben
 
 ![Abzählen](./images/count4.png)
 
-_Am Baum sollten rote Äpfel hängen_
+_Am Baum sollten nur rote Äpfel hängen_
 
 ### Mengengleichheit
 
 ![Mengengleichheit](./images/qe4.png)
 
-_Sie Sonne sollte einen Sonnenbrille mit dunklen Gläsern tragen_
+_Sie Sonne sollte zwei Strahlenkreise haben_
 
 ### Simultanerfassung
 
 ![Simultanerfassung](./images/ol4.png)
 
-_Der Regenbogen sollte zu sehen sein_
+_Am Regenbogen sollten Sterne zu sehen sein_
 
 ### Mengen ergänzen
 
 ![Mengen ergänzen](./images/aq4.png)
 
-_Am Strauch sollten Früchte hängen und keine Blüten mehr zu sehen sein_
+_Am rechten Strauch sollten acht (Level 3 fünf) Früchte hängen_
 
 ### Zahlenseriation
 
 ![Zahlenseriation](./images/zs4.png)
 
-_Auf dem Teich sollten Seerosen zu sehen sein_
+_Auf dem Teich sollten 4 alleinstehende Blätter zu sehen sein_
 
 ### Mengenvergleich
 
 ![Mengenvergleich](./images/qc4.png)
 
-_Die Blume sollte aufgeblüht sein_
+_Die Blume sollte drei Blätter am Stängel haben_
 
 ### Orientierung
 
 ![Orientierung](./images/o4.png)
 
-_Das Haus sollte eine Tür haben_
+_Das Haus sollte eine Fesnter in der Tür haben_
 
 ### Mengen reduzieren
 
 ![Mengen reduzieren](./images/rq4.png)
 
-_Am Strauch sollten rote Tomaten hängen_
+_Am Strauch sollten mindestens sieben Tomaten hängen_
 
 Um die Auswertung zu erleichtern haben wir ein PDF erstellt, dass die Bilder für die Level 4 Badges als Übersicht darstellt. 
 
