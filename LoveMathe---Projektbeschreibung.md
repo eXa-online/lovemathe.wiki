@@ -2,7 +2,7 @@ LoveMathe ist ein Gemeinschaftsprojekt des Bildungszentrum Püchau e.V. und der 
 # Motivation
 Im Unterricht fällt es mitunter auf, dass Kinder, die bisher nicht als schlechte Schüler:innen aufgefallen sind, mit Ende des zweiten bzw. Beginn des dritten Schuljahres Leistungsabfälle im Fach Mathematik haben.
 
-Beschäftigt man sich nun genauer mit diesen Kindern so kann häufig festgestellt werden, ihnen mathematische Grundfähigkeiten fehlen die bis dahin nicht auffällig waren, weil die Kinder Strategien entwickelt haben, diese Defizite zu kompensieren (z.B. durch Abzählen unter Zuhilfenahme der Finger).
+Beschäftigt man sich nun genauer mit diesen Kindern so kann häufig festgestellt werden, dass ihnen mathematische Grundfähigkeiten fehlen die bis dahin nicht auffällig waren, weil die Kinder Strategien entwickelt haben, diese Defizite zu kompensieren (z.B. durch Abzählen unter Zuhilfenahme der Finger).
 
 Will man nun diese Defizite, parallel zum weitergehenden Mathematikunterricht ausgleichen, entstehen für die Kinder und die Pädagog:innen einerseits erhebliche Mehraufwände und andererseits kann dann nicht mehr verhindert werden, dass der Abstand zu den Mitschüler:innen vergrößert wird.
 
