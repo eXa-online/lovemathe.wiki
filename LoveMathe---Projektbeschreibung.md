@@ -26,6 +26,6 @@ Während wir stetig an der Verfeinerung der Vorschultests arbeiten, haben wir sc
 Digitale Förderspiele, auch hier wieder "nur" als Ergänzung zur individuellen Förderung gedacht, können die Pädagog:innen und Eltern deutlich entlasten und bringen zudem, durch das spielerische Element und das digitale Medium, Abwechslung und hoffentlich auch mehr Spaß in die Förderung.
 Insofern ist die Entwicklung von Förderspielen der nächste logische Schritt, den wir auch sehr gerne gehen wollen.
 Allerdings ist es nicht möglich das komplett aus eigener Kraft zu "stemmen".
-Es sind schon umfangreiche finanzielle Mittel in die Testspiele geflossen (vom Preisgeld der Ferry Porsche Challenge war nur ein Teil gedeckt) und die weiteren Arbeiten werden mit Sicherheit noch personal- und somit kostenintensiver werden. 
+Es sind schon umfangreiche finanzielle Mittel in die Testspiele geflossen (vom Preisgeld der Ferry Porsche Challenge war nur ein Teil gedeckt) und die weiteren Arbeiten werden mit Sicherheit noch personal- und somit kostenintensiver. 
 Und schließlich ist es für den Erfolg unerlässlich, dass das Projekt auf eine viel breitere Basis mit einer großen Anzahl an Kooperationspartnern gestellt wird. Das erfordert einen sehr hohen Kommunikationsaufwand den wir nicht parallel zum "Tagesgeschäft" abarbeiten können.
 Aus diesem Grund sind wir hierfür auf weitere Unterstützer und Förderer angewiesen.
