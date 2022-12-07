@@ -11,7 +11,7 @@ Wären diese Schwierigkeiten schon spätestens mit Beginn der Schulzeit, besser 
 # Lösungsansatz
 Ideal wäre es natürlich alle Kinder im Vorschulalter auf potenzielle Rechenschwierigkeiten zu testen und damit diejenigen Kinder zu identifizieren, für die eine gezielte Förderung sinnvoll wäre. Momentan ist es allerdings personell nicht möglich, diesen Aufwand zu erbringen. Ein Test dauert, ohne Vor- und Nachbereitung, mindestens ca. 20 bis 30 Minuten und in Deutschland werden jährlich ca. 750.000 Kinder eingeschult.
 
-Mit LoveMathe haben wir einen Vor-Test entwickelt der helfen soll die Kinder zu identifizieren für die ein gezielter Test auf Rechenschwierigkeiten nicht sinnvoll ist. Damit wird es möglich das Maß der zu testenden Kinder auf ein notwendiges Maß zu reduzieren.
+Mit LoveMathe haben wir einen Vor-Test entwickelt der helfen soll die Kinder zu identifizieren für die ein gezielter Test auf Rechenschwierigkeiten sinnvoll ist. Damit wird es möglich das Maß der zu testenden Kinder auf ein notwendiges Maß zu reduzieren.
 
 Dabei soll betont werden, dass wir nicht den Anspruch haben die 1:1 Tests mit Psycholog:innen bzw. Pädagog:innen auch nur teilweise zu ersetzen, das halten wir für nicht sinnvoll und auch nicht für möglich. Vielmehr sehen wir diesen Test als präventive Unterstützung.
 
