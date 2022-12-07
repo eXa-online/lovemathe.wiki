@@ -6,7 +6,7 @@ Beschäftigt man sich nun genauer mit diesen Kindern so kann häufig festgestell
 
 Will man nun diese Defizite, parallel zum weitergehenden Mathematikunterricht ausgleichen, entstehen für die Kinder und die Pädagog:innen einerseits erhebliche Mehraufwände und andererseits kann dann nicht mehr verhindert werden, dass der Abstand zu den Mitschüler:innen vergrößert wird.
 
-Wären diese Schwierigkeiten schon spätestens mit Beginn der Schulzeit, besser noch davor, festgestellt worden, dann hätte das Kind gezielt gefördert werden und der Abstand zu den Mitschüler:innen deutlich verringert, wenn nicht sogar beseitigt werden können.
+Wären diese Schwierigkeiten schon spätestens mit Beginn der Schulzeit, besser noch davor, festgestellt worden, dann hätte das Kind gezielt gefördert und der Abstand zu den Mitschüler:innen deutlich verringert, wenn nicht sogar beseitigt werden können.
 
 # Lösungsansatz
 Ideal wäre es natürlich alle Kinder im Vorschulalter auf potenzielle Rechenschwierigkeiten zu testen und damit diejenigen Kinder zu identifizieren, für die eine gezielte Förderung sinnvoll wäre. Momentan ist es allerdings personell nicht möglich, diesen Aufwand zu erbringen. Ein Test dauert, ohne Vor- und Nachbereitung, mindestens ca. 20 bis 30 Minuten und in Deutschland werden jährlich ca. 750.000 Kinder eingeschult.
