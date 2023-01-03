@@ -1,5 +1,12 @@
-Hier sollen alle gesammelten Erkenntnisse zur Recherche dokumentiert werden.
+Hier werden nach Möglichkeit alle verfügbaren bzw. veröffentlichten Berichte / Informationen zur Problematik Dyskalkulie gesammelt.
 
-# UI/UX
+# Medien / Presse / TV
 
-- 
+[Markus Lanz vom 16.11.2022](https://www.zdf.de/gesellschaft/markus-lanz/markus-lanz-vom-16-november-2022-100.html)
+[n-tv vom 09.12.2022](https://www.n-tv.de/politik/Experten-sehen-alarmierende-Zustaende-an-Grundschulen-article23773097.html)
+[Stadt Leipzig vom 23.11.2022](https://www.leipzig.de/news/news/zukunftsorientiertes-lernen-von-kindesbeinen-an)
+[SZ_09.12.2022](https://www.sueddeutsche.de/politik/grundschulen-bildungskrise-gutachten-wissenschaftliche-kommission-1.5712268)
+[SZ_11.12.2022](https://www.sueddeutsche.de/meinung/kommentar-grundschule-kinder-reformen-1.5713425)
+
+
+
