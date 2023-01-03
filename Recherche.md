@@ -1,4 +1,4 @@
-Hier werden nach Möglichkeit alle verfügbaren bzw. veröffentlichten Berichte / Informationen zur Problematik Dyskalkulie gesammelt.
+Hier werden nach Möglichkeit alle verfügbaren bzw. veröffentlichten Berichte / Informationen zur Problematik Dyskalkulie gesammelt. (Alle Presseartikel liegen auch als pdf vor.)
 
 # Medien / Presse / TV
 
