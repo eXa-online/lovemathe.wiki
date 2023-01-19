@@ -3,6 +3,7 @@ Hier werden nach Möglichkeit alle verfügbaren bzw. veröffentlichten Berichte 
 # Medien / Presse / TV
 
 [Markus Lanz vom 16.11.2022](https://www.zdf.de/gesellschaft/markus-lanz/markus-lanz-vom-16-november-2022-100.html)
+
 Teilnehmer:
 * Bettina Stark-Watzinger: Bundesministerin für Bildung und Forschung
 * Philippa Sigl-Glöckner: Ökonomin
