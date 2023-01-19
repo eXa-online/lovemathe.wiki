@@ -3,6 +3,11 @@ Hier werden nach Möglichkeit alle verfügbaren bzw. veröffentlichten Berichte 
 # Medien / Presse / TV
 
 [Markus Lanz vom 16.11.2022](https://www.zdf.de/gesellschaft/markus-lanz/markus-lanz-vom-16-november-2022-100.html)
+Teilnehmer:
+* Bettina Stark-Watzinger: Bundesministerin für Bildung und Forschung
+* Philippa Sigl-Glöckner: Ökonomin
+* Aladin El-Mafaalani: Bildungs- und Integrationsexperte
+* Sascha Lobo: Autor und Vortragsredner
 
 [MDR Sachsenspiegel 02.01.2023](https://www.ardmediathek.de/video/mdr-sachsenspiegel/mdr-sachsenspiegel/mdr-sachsen/Y3JpZDovL21kci5kZS9iZWl0cmFnL2Ntcy82MjIyNDQ0Ni05YmRiLTQ0OGQtYjAzZC02N2JjMGFiZjRmMjA)
 
