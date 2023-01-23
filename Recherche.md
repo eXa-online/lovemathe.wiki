@@ -17,7 +17,15 @@ Hier werden nach Möglichkeit alle verfügbaren bzw. veröffentlichten Berichte 
 
 [MDR Sachsenspiegel 02.01.2023](https://www.ardmediathek.de/video/mdr-sachsenspiegel/mdr-sachsenspiegel/mdr-sachsen/Y3JpZDovL21kci5kZS9iZWl0cmFnL2Ntcy82MjIyNDQ0Ni05YmRiLTQ0OGQtYjAzZC02N2JjMGFiZjRmMjA)
 
+* Sendung ist leider nicht mehr verfügbar. Der https://www.landeselternrat-sachsen.de/ fordert von der Politik eine Förderung bei Lernschwierigkeiten wie Dyskalkulie.
+
 [n-tv vom 09.12.2022](https://www.n-tv.de/politik/Experten-sehen-alarmierende-Zustaende-an-Grundschulen-article23773097.html)
+
+* die Ständige Wissenschaftliche Kommision (SWK) stellt in einem Gutachten fest: Lesen, Schreiben, Rechnen: Vielen Viertklässlern fehlt es an grundlegenden Kompetenzen
+* Der Grundschule gelinge es in vielen Fällen nicht, grundlegende Kompetenzen an alle Kinder zu vermitteln 
+* Die Studien hatten gezeigt, dass etwa jeder fünfte Viertklässler Mindeststandards in Deutsch und Mathematik nicht erreicht und fast jedes vierte sieben-bis zehnjährige Kind ein erhöhtes Risiko für psychische Auffälligkeiten zeigt.
+* Grundschüler, die beim Übergang auf die nächsthöhere Schule nicht richtig lesen, verstehen, rechnen und schreiben können, werden es auch auf dem weiteren Bildungsweg bis hin zum Abschluss schwerer haben und wahrscheinlich auch im Leben insgesamt.
+* Die Experten schlagen 20 Maßnahmen vor, die bereits in der Kita greifen sollen.
 
 [Stadt Leipzig vom 23.11.2022](https://www.leipzig.de/news/news/zukunftsorientiertes-lernen-von-kindesbeinen-an)
 
