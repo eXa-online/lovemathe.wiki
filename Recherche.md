@@ -29,6 +29,9 @@ Hier werden nach Möglichkeit alle verfügbaren bzw. veröffentlichten Berichte 
 
 [Stadt Leipzig vom 23.11.2022](https://www.leipzig.de/news/news/zukunftsorientiertes-lernen-von-kindesbeinen-an)
 
+* Die Stadt Leipzig hat mit Unterstützung durch die Lecos GmbH die 53 kommunalen Kindertagesstätten im November 2022 mit je einem interaktiven 65-Zoll-Display ausgestattet.
+* Lern-Apps wie Anton, Antolin oder Lük werden auf den Systemen ebenso bereitstehen wie die Waldfibel-App oder Inhalte aus der Sendung mit der Maus. Ziel ist es, Medienerziehung frühzeitig und zielgerichtet in den Kindergartenalltag zu integrieren und so die primäre Medienerziehung innerhalb der Familie sinnvoll zu ergänzen. 
+
 [SZ_09.12.2022](https://www.sueddeutsche.de/politik/grundschulen-bildungskrise-gutachten-wissenschaftliche-kommission-1.5712268)
 
 [SZ_11.12.2022](https://www.sueddeutsche.de/meinung/kommentar-grundschule-kinder-reformen-1.5713425)
