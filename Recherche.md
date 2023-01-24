@@ -35,6 +35,7 @@ Hier werden nach Möglichkeit alle verfügbaren bzw. veröffentlichten Berichte 
 [SZ_09.12.2022](https://www.sueddeutsche.de/politik/grundschulen-bildungskrise-gutachten-wissenschaftliche-kommission-1.5712268)
 
 [SZ_11.12.2022](https://www.sueddeutsche.de/meinung/kommentar-grundschule-kinder-reformen-1.5713425)
+* Die beiden Artikel in der SZ ähneln sich vom Inhalt und greifen die aktuellen Probleme wie schon auf n-tv beschrieben auf.
 
 
 
